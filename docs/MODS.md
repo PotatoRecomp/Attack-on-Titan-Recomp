@@ -123,6 +123,12 @@ Rules, or the game will not take it:
 Start with the first step now.
 ```
 
+## Blades, scabbards, ODM gear and horses
+
+The same as part C. If you make a new sword, put it exactly where the old one is: its handle on the old handle, pointing the same way. Delete the old sword, then Export.
+
+The new shape is only for the weapon you opened. Other swords with the same original shape do not change.
+
 ## If something goes wrong
 
 The picture is not recognised: pick the part on the right first, then press Replace picture.
@@ -264,6 +270,12 @@ Rules, or the game will not take it:
 
 Start with the first step now.
 ```
+
+## Bilah, sarung, ODM Gear, dan kuda
+
+Caranya sama dengan bagian C. Kalau membuat pedang baru, taruh persis di tempat pedang lama: pegangannya di pegangan lama, arahnya sama. Hapus pedang lamanya, lalu Export.
+
+Bentuk baru hanya untuk senjata yang kamu buka. Pedang lain yang bentuk aslinya sama tidak ikut berubah.
 
 ## Kalau ada masalah
 

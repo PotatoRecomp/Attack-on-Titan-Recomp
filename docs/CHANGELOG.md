@@ -8,6 +8,7 @@ First public release.
 - 60 FPS at the game's normal speed, or 30 for weak phones. The picture fills the whole screen without stretching.
 - Touch controls made for a phone: menus are tapped or swiped, and every button and part of the battle HUD can be moved, resized or hidden.
 - First person view.
+- Item button: one swipe moves one item. Hold it for a wheel, slide to the item and let go.
 - FOV button: hold and slide to set how wide you see, 0.5x to 3x. Turn it on in *Recomp > Screen*.
 - Gamepads over Bluetooth or USB. Select opens the Recomp settings; hold it to provoke Titans.
 
@@ -18,7 +19,7 @@ First public release.
 **Your files**
 - The game may lie on the SD card, also inside another folder.
 - Saves from a PS Vita or Vita3K, from any region. Your own DLC.
-- Mods for textures and 3D models, with a preview. Blades, scabbards and ODM gear have their names from the game.
+- Mods for textures and 3D models, with a preview. Every model goes out and in as GLB: characters, Titans, horses, blades, scabbards and ODM gear.
 
 **App**
 - English and Indonesian.

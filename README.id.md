@@ -59,7 +59,7 @@ Ini namanya static recompilation: kode gamenya diterjemahkan oleh alat, bukan di
 
 **Grafis.** Resolusi 3D 40% sampai 200%, FSR, tepi halus, bangunan jauh tetap detail, filter warna, dan preset untuk HP lemah sampai kencang.
 
-**Mod.** Ganti gambar dan model 3D karakter atau Titan dari dalam aplikasi, dengan pratinjau yang bisa diputar. [Cara membuatnya](docs/MODS.md).
+**Mod.** Ganti gambar dan model 3D karakter, Titan, senjata, dan kuda dari dalam aplikasi, dengan pratinjau yang bisa diputar. [Cara membuatnya](docs/MODS.md).
 
 **Save dan DLC milikmu.** Save dari PS Vita atau Vita3K bisa dimuat, semua region. DLC milikmu juga bisa dipasang.
 

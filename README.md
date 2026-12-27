@@ -59,7 +59,7 @@ This is static recompilation: the game's code was translated by a tool, not rewr
 
 **Graphics.** 3D resolution from 40% to 200%, FSR upscaling, smoother edges, far buildings in full detail, colour filters, and presets for weak and strong phones.
 
-**Mods.** Swap textures and 3D models of characters and Titans inside the app, with a preview you can turn. [How to make one](docs/MODS.md).
+**Mods.** Swap textures and 3D models of characters, Titans, weapons and horses inside the app, with a preview you can turn. [How to make one](docs/MODS.md).
 
 **Your saves and DLC.** Bring a save from a PS Vita or Vita3K, from any region. Your own DLC can be added too.
 
