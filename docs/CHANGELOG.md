@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Attempted fix for characters missing their body (only the hair was drawn) on Adreno 650 with the built-in driver 512.502. Not confirmed on such a phone yet.
+- Nothing changes on other phones.
+
 ## 1.0.0
 
 First public release.
