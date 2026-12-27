@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Fixed: characters and Titans missing their body (only hair left) on Snapdragon phones with an older graphics driver, seen on Adreno 610 and 650. A change in 1.0.0 caused it; 1.0.1 did not reach all of these phones.
+- Those phones prepare their shaders once more at the first start. This can take a few minutes.
+
 ## 1.0.1
 
 - Attempted fix for characters missing their body (only the hair was drawn) on Adreno 650 with the built-in driver 512.502. Not confirmed on such a phone yet.
