@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.0.3
+
+**Fixed**
+- The screen that stayed dark forever while saving or loading on some phones. A short notice now says *Game saved* and *Save loaded*.
+- Sound that stayed silent after a phone call or after changing headphones.
+- A damaged game file led to a black screen or a crash without a word. It is now reported, and unpacking again really replaces it. When unpacking fails, the message says why.
+- At 60 FPS the camera shake ran twice as fast as in the original, so small Titans far away seemed to have a fit.
+- The game's videos and pictures no longer show in the phone's gallery, including those already there.
+- Whole-body mods: the mod's face no longer shows up on outfits it does not belong to.
+- The Back button that did nothing on the expedition route screen is gone. The way out is Fall Back.
+
+**Sound**
+- Wind, leaves and distant footsteps are no longer too loud, and the volume no longer rises and falls by itself. The mix follows the original game, with effects 30% quieter.
+- A larger sound buffer against crackling.
+
+**Controls**
+- New button in battle: Provoke Titans. It can be moved in the layout editor.
+- Gamepad: Select is now the game's own gesture and Provoke Titans button. The settings open with Home, or with L3 and R3 together.
+- Less, More and OK buttons while you choose how many to buy or sell.
+- The left stick is always visible.
+
+**Lighter**
+- The game no longer waits for the screen in every frame, so the processor is not pushed without need. Picture quality stays the same.
+- At 30 FPS, 90 and 120 Hz screens go down to 60 Hz.
+- When the phone gets too hot, the game offers 30 FPS in the camp or the main menu.
+
+**Storage**
+- A game file on the SD card is unpacked to the SD card too, if there is room.
+
+**Not confirmed yet.** Phones with a PowerVR graphics chip that read textures wrong (black or broken picture) are now noticed by the game, which then uses another format. That and unpacking to an SD card have not been tried on such a phone.
+
 ## 1.0.2
 
 - Fixed: characters and Titans missing their body (only hair left) on Snapdragon phones with an older graphics driver, seen on Adreno 610 and 650. A change in 1.0.0 caused it; 1.0.1 did not reach all of these phones.

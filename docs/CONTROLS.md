@@ -16,7 +16,7 @@ There is no virtual D-pad. Menus are tapped directly; you do not have to move a 
 | Item | Tap to use, swipe left or right to change |
 | Team orders | Spread, escort or focus. Only there when you have a team |
 | Decisive signal | Appears when its meter is full |
-| Taunt | Titans nearby come for you |
+| Provoke Titans | Titans nearby come for you. Not on a horse. On a gamepad: Select |
 
 Drag an empty part of the screen to turn the camera. Tap the minimap to switch between the whole map and the near one. When your squad is full,
 tap the face of the member you want to replace.
