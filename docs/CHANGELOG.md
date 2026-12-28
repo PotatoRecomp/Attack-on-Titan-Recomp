@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.0.4
+
+**Fixed**
+- The short stutter that came back every 10 seconds on some phones. Fights no longer hitch when a trophy is won.
+- A rare crash in the camp after long play.
+- Sound that died completely during play on some phones.
+- A game file that is missing or cut short is now reported. Before, the game crashed when starting to play, or froze at a video.
+- Leaving the game no longer scrambles the phone's home screen.
+- Questions and notices in the camp no longer flicker.
+- The smoke signal asking for help is green again, as in the original.
+- The item row no longer falls apart when the HUD is resized or moved.
+
+**Fights**
+- The camera shake when a Titan stomps or you attack is much softer.
+- Titan form: the buttons stay those of a Titan while someone is speaking.
+- The hint for combat orders now names the steps: lock on to a Titan first, then tap the Action button.
+
+**Controls**
+- Mission results: the Back button that did nothing is now Skip. A tap on the empty part beside the list goes on too.
+- In the camp the character stops as soon as the stick is let go, even while the sprint button is still held.
+
+**Not confirmed yet.** These work in tests on a PC but have not been confirmed on a phone:
+- Small Titans that twitched when their movement changed.
+- A companion's horse that walks on the spot against a low wall is helped over it after 4 seconds. It could hold up a whole mission.
+- When the game folder cannot be written to, the save goes to the phone's own storage. A failed save now says why.
+- At 30 FPS, 90 and 120 Hz screens are asked to go down to 60 Hz right away.
+
 ## 1.0.3
 
 **Fixed**
