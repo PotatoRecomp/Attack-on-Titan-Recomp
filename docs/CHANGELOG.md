@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.0.5
+
+**Fixed**
+- A crash during missions that came with 1.0.4. It was the crash reported most.
+- Roofs and ground that swayed when the camera turned on wide screens.
+- Mod screen: Mikasa's cheek no longer has a hole.
+
+**Performance**
+- Less processor work for drawing.
+- The color filter costs the GPU less.
+- People far away are drawn with simpler shapes. Up close nothing changes.
+
+**Not confirmed yet.** These have not been confirmed on a phone that had the problem:
+- On-screen buttons that shrank by themselves after coming back from another app.
+- Stuck at the end of a video: the game now goes on by itself after a few seconds.
+- Sound that was gone after coming back from the background on some phones: the game opens its sound again.
+- The help for a companion's stuck horse no longer lifts horses that are simply standing still.
+
+**Known problems**
+- A rarer crash during missions and one in the camp are still there. If the game closes by itself, please send the report.
+
 ## 1.0.4
 
 **Fixed**
